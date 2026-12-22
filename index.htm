@@ -2,11 +2,31 @@
 
 <html>
 <head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+
+  // Must run before Google Analytics loads
+  gtag("consent", "default", {
+    analytics_storage: "denied",
+    ad_storage: "denied",
+    ad_user_data: "denied",
+    ad_personalization: "denied",
+    wait_for_update: 500
+  });
+</script>
+<script defer src="cookies.js"></script>
 <meta http-equiv="Content-Language" content="en-gb">
 <title>Thomas's Website</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <div id="cookies" role="region" aria-labelledby="cookies-title">
+      <h2 id="cookies-title">Cookie preferences</h2>
+      <p>We use Google Analytics to understand how visitors use this site. Analytics stays disabled unless you accept. Your choice is saved in this browser. Read our <a href="https://sunflowerthomas.xyz/privacy_policy.html">privacy policy</a>.</p>
+      <button id="accept-cookies" type="button">Accept analytics</button>
+      <button id="reject-cookies" type="button">Reject analytics</button>
+    </div>
 <!--  <div id="title">
     <h1>This website is currently being redesigned</h1><br>
     <p>You will soon be able to access the new website on <a href="https://www.sunflowerthomas.xyz">www.sunflowerthomas.xyz</a>.</p>
