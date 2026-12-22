@@ -42,3 +42,27 @@ body {
 a {
   color: coral;
 }
+
+#cookies {
+    position: fixed;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    box-sizing: border-box;
+    width: min(600px, calc(100% - 32px));
+    padding: 16px;
+    border: 2px solid white;
+    border-radius: 7px;
+    background-color: rgb(34, 102, 78);
+    box-shadow: 0 2px 12px rgb(0 0 0 / 50%);
+    z-index: 1000;
+}
+
+#cookies h2 {
+    margin-top: 0;
+}
+
+#cookies button {
+    margin-right: 8px;
+    padding: 8px 12px;
+}

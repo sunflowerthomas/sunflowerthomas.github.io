@@ -14,30 +14,18 @@
     ad_personalization: "denied",
     wait_for_update: 500
   });
-
-  gtag("js", new Date());
-  gtag("config", "G-XXXXXXXXXX", {
-    anonymize_ip: true
-  });
 </script>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-8TYGBQ1X7D"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-8TYGBQ1X7D');
-</script>
+<script defer src="cookies.js"></script>
 <meta http-equiv="Content-Language" content="en-gb">
 <title>Thomas's Website</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div id="title">
-      <h1>Cookies</h1><br>
-      <p>We use Google Analytics to collect data about visitors.<br>By accepting, you allow Google to collect data about you.</p>
-      <button type="button">Accept</button>
+    <div id="cookies" role="region" aria-labelledby="cookies-title">
+      <h2 id="cookies-title">Cookie preferences</h2>
+      <p>We use Google Analytics to understand how visitors use this site. Analytics stays disabled unless you accept. Your choice is saved in this browser. Read our <a href="https://sunflowerthomas.xyz/privacy_policy.html">privacy policy</a>.</p>
+      <button id="accept-cookies" type="button">Accept analytics</button>
+      <button id="reject-cookies" type="button">Reject analytics</button>
     </div>
 <!--  <div id="title">
     <h1>This website is currently being redesigned</h1><br>
