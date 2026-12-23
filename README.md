@@ -5,4 +5,4 @@
 
 This is the GitHub repository where I work on my website, which is hosted via GitHub pages on [sunflowerthomas.xyz](https://sunflowerthomas.xyz).
 
-> I will update this README very soon with more information about the website and it's technology stack.
+The site uses Bootstrap as a CSS framework as I kinda suck at CSS.
