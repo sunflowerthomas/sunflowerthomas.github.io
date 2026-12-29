@@ -3,6 +3,8 @@
 
 ----------
 
+![Website main page](https://sunflowerthomas.xyz/assets/projects/website.png)
+
 This is my personal website, which is hosted via GitHub pages on [sunflowerthomas.xyz](https://sunflowerthomas.xyz), which is where you can visit the site.
 The site contains information about myself and the projects that I have worked on, as well as some future ideas.
 I hope you enjoy this site just as much as I was making it.
